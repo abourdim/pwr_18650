@@ -8,7 +8,7 @@ This is a plug-in power board for `2wd_camera_robot_neo`. It is 94 × 22 mm with
 
 | | |
 |---|---|
-| Battery | One of: an 18650 in the holder, the **J2 Phoenix** 2.54 mm terminal, or the **J3 JST PH** 2.0 mm connector. They are wired in parallel, so use only one source at a time. |
+| Battery | One of: an 18650 in the holder, the **J5 Phoenix** 2.54 mm terminal, or the **J6 JST PH** 2.0 mm connector. They are wired in parallel, so use only one source at a time. |
 | Charging | USB-C 5 V into the TP4056 at 1 A. The red LED is on while charging, the green LED when full. |
 | Power path | On USB, the board runs from USB through D2 and Q1 cuts the battery off, so charging ends properly. Without USB it runs from the cell. |
 | ON / OFF | SW1 only drives the Q2 load switch (an AO3401A), so the 500 mA switch no longer carries battery current. |
@@ -16,7 +16,7 @@ This is a plug-in power board for `2wd_camera_robot_neo`. It is 94 × 22 mm with
 | 3.3 V out | AP2112K-3.3, up to 600 mA, from the switched battery rail (VSW). |
 | Protection | DW01A + FS8205A on the cell, plus Q3 against a battery fitted backwards. |
 
-## Plug J4 (1 × 5, 2.54 mm)
+## Plug J7 (1 × 5, 2.54 mm)
 
 One row, one pin per signal. The same pinout is used on both power boards, so either one plugs into the same socket. The silkscreen names every pin.
 
@@ -30,17 +30,17 @@ One row, one pin per signal. The same pinout is used on both power boards, so ei
 
 ## Output connectors
 
-All five are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J4: about 1 A in total from the MT3608.
+All five are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J7: about 1 A in total from the MT3608.
 
 | Connector | Pins |
 |---|---|
-| **J5 USB-C** (5 V out) | VBUS = 5 V. R15 and R16 (56 kΩ) on CC1 and CC2 tell a phone or USB device it may draw default USB power. A charger plugged in here by mistake sees no device and stays off. |
-| **J6 JST PH** 2-pin, 2.0 mm | 1 = 5 V, 2 = GND |
-| **J7 Phoenix** 2-pin, 2.54 mm | 1 = 5 V, 2 = GND |
+| **J4 USB-C** (5 V out) | VBUS = 5 V. R11 and R12 (56 kΩ) on CC1 and CC2 tell a phone or USB device it may draw default USB power. A charger plugged in here by mistake sees no device and stays off. |
+| **J2 JST PH** 2-pin, 2.0 mm | 1 = 5 V, 2 = GND |
+| **J3 Phoenix** 2-pin, 2.54 mm | 1 = 5 V, 2 = GND |
 | **J8 JST PH** 2-pin, 2.0 mm | 1 = 3.3 V, 2 = GND |
 | **J9 Phoenix** 2-pin, 2.54 mm | 1 = 3.3 V, 2 = GND |
 
-The silkscreen marks 5V or 3V3, and G, at each pin. J5 to J9 are on the top edge, 5 V ones first. **Careful:** the outputs use the same 2-pin connectors and pin order as the battery inputs, so a battery lead also fits an output. Never plug the battery into an output: on J8 or J9 it would put up to 4.2 V on the 3.3 V rail. J1, the charging input, is on the bottom edge and marked CHARGE; J5 is marked 5V OUT.
+The silkscreen marks 5V or 3V3, and G, at each pin. J4, J2, J3, then J8 and J9 are on the top edge, 5 V ones first. **Careful:** the outputs use the same 2-pin connectors and pin order as the battery inputs, so a battery lead also fits an output. Never plug the battery into an output: on J8 or J9 it would put up to 4.2 V on the 3.3 V rail. J1, the charging input, is on the bottom edge and marked CHARGE; J4 is marked 5V OUT.
 
 ## Part numbers
 
@@ -48,8 +48,8 @@ KiCad renumbered the parts by position on 2026-12-16, so the numbers no longer m
 
 | Part | Ref |
 |---|---|
-| Plug to main board | J4 |
-| Phoenix / JST PH battery inputs | J2 / J3 |
+| Plug to main board | J7 |
+| Phoenix / JST PH battery inputs | J5 / J6 |
 | TP4056 / MT3608 / AP2112 / DW01A | U2 / U1 / U3 / U4 |
 | Power-path FET / load switch / reverse-battery FET | Q1 / Q2 / Q3 |
 | FS8205A | Q4 |

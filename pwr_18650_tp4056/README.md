@@ -1,6 +1,6 @@
 # PWR-18650 v2: TP4056 power plugin with 5 V and 3.3 V
 
-This is a plug-in power board for `2wd_camera_robot_neo`. It is 78 × 22 mm with 3 mm rounded corners, the size of an MPD BH-18650-PC holder. The holder sits on top and every other part is on the bottom.
+This is a plug-in power board for `2wd_camera_robot_neo`. It is 100 × 22 mm with 3 mm rounded corners: 78 mm for the MPD BH-18650-PC holder plus a 22 mm output end. The holder sits on top and most parts are on the bottom. The output connectors sit on top of the output end, past the holder.
 
 ![bottom](docs/render_bottom.png)
 
@@ -26,6 +26,18 @@ The plug sits in the same position, with the same pinout, as on the IP5306 board
 | 3 | GND | 4 | GND |
 | 5 | 3V3 | 6 | BAT_SENSE = VBAT / 2 |
 | 7 | CHRG# (open drain, low = charging) | 8 | 3V3 |
+
+## Output connectors (top side, on the output end)
+
+All three are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J4: about 1 A in total from the MT3608.
+
+| Connector | Pins |
+|---|---|
+| **J5 USB-C** (5 V out) | VBUS = 5 V. R15 and R16 (56 kΩ) on CC1 and CC2 tell a phone or USB device it may draw default USB power. A charger plugged in here by mistake sees no device and stays off. |
+| **J6 JST PH** 3-pin, 2.0 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
+| **J7 Phoenix** 3-pin, 2.54 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
+
+The silkscreen marks 5V, 3V3 and G at each pin. These outputs are 3-pin, so a 2-pin battery lead cannot go into them by mistake. R15 and R16 are on the bottom side under the output end. J1, the USB-C on the bottom next to the plug, is still the charging input.
 
 ## Part numbers
 

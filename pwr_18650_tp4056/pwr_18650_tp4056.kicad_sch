@@ -7,7 +7,7 @@
 	(title_block
 		(title "PWR-18650 power plugin")
 		(date "2026-12-16")
-		(rev "v2")
+		(rev "v3")
 		(company "2wd_camera_robot_neo")
 	)
 	(lib_symbols
@@ -5489,7 +5489,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 144.78) (xy 220.98 144.78)
+			(xy 226.06 144.78) (xy 213.36 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5969,7 +5969,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 147.32) (xy 218.44 147.32)
+			(xy 226.06 147.32) (xy 213.36 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6378,7 +6378,7 @@
 		(uuid "5f7145a7-234c-421a-9ac5-0e326f89dee4")
 	)
 	(label "3V3"
-		(at 220.98 144.78 0)
+		(at 213.36 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6448,7 +6448,7 @@
 		(uuid "f5649f20-b305-42bd-b87f-cd27f6d79258")
 	)
 	(label "CHRG#"
-		(at 218.44 147.32 0)
+		(at 213.36 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12019,22 +12019,20 @@
 		(fields_autoplaced no)
 		(uuid "4c730262-53d4-4335-a954-06222af0f5ac")
 		(property "Reference" "J6"
-			(at 378.46 137.16 0)
+			(at 375.92 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Value" "JST PH 5V"
-			(at 378.46 139.7 0)
+			(at 375.92 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Footprint" "pwr18650:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 375.92 132.08 0.0000)
@@ -12080,22 +12078,20 @@
 		(fields_autoplaced no)
 		(uuid "1174c519-9abb-4ee8-8682-37f8061edb7f")
 		(property "Reference" "J7"
-			(at 398.78 137.16 0)
+			(at 396.24 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Value" "PHOENIX 5V"
-			(at 398.78 139.7 0)
+			(at 396.24 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
 			(at 396.24 132.08 0.0000)
@@ -12518,7 +12514,7 @@
 		)
 		(uuid "abfb4f9a-a6c7-4511-8897-4b4b48f0dbde")
 	)
-	(text "J5 is a 5 V source: 56k Rp on CC1/CC2 = default USB power.\nA charger plugged into J5 sees no sink, so it stays off.\nJ6 / J7 pins: 1 = 5 V, 2 = 3.3 V, 3 = GND"
+	(text "J5: 5 V USB-C source, 56k Rp on CC1 / CC2\n(default USB power; a charger sees no sink)\nJ6 / J7 = 5 V, J8 / J9 = 3.3 V\npin 1 = +, pin 2 = GND"
 		(exclude_from_sim no)
 		(at 314.96 157.48 0.0000)
 		(effects
@@ -12607,7 +12603,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 149.86) (xy 218.44 149.86)
+			(xy 226.06 149.86) (xy 213.36 149.86)
 		)
 		(stroke
 			(width 0)
@@ -12616,12 +12612,12 @@
 		(uuid "b580c079-9fb0-4fa4-8806-2a7d40f8d722")
 	)
 	(label "BAT_SENSE"
-		(at 218.44 149.86 180)
+		(at 213.36 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d4525c5f-8e72-4682-97b1-614f63c6158f")
 	)
@@ -12732,22 +12728,20 @@
 		(fields_autoplaced no)
 		(uuid "6c28c83f-68d7-49ce-ae35-76d08b1cc484")
 		(property "Reference" "J8"
-			(at 378.46 154.94 0)
+			(at 375.92 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Value" "JST PH 3V3"
-			(at 378.46 157.48 0)
+			(at 375.92 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Footprint" "pwr18650:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 375.92 149.86 0.0000)
@@ -12793,22 +12787,20 @@
 		(fields_autoplaced no)
 		(uuid "2ceda31e-e7c6-4351-8b19-ad0c1b1a4660")
 		(property "Reference" "J9"
-			(at 398.78 154.94 0)
+			(at 396.24 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Value" "PHOENIX 3V3"
-			(at 398.78 157.48 0)
+			(at 396.24 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-			)
+				)
 		)
 		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
 			(at 396.24 149.86 0.0000)

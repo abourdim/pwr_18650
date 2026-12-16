@@ -9,8 +9,10 @@ J2,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,JST PH 2.0,C173752
 J3,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,PHOENIX 2.54,C5188442
 J4,PinHeader_1x05_P2.54mm_Vertical,1,PWR_PLUG 1x05,
 J5,USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder,1,5V OUT USB-C,C283540
-J6,JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal,1,JST PH OUT,C157929
-J7,"TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal",1,PHOENIX OUT,C5288763
+J6,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,JST PH 5V,C173752
+J7,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,PHOENIX 5V,C5188442
+J8,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,JST PH 3V3,C173752
+J9,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,PHOENIX 3V3,C5188442
 L1,L_Taiyo-Yuden_NR-60xx_HandSoldering,1,1uH,C135299
 Q1,SOT-23_Handsoldering,1,AO3401A,C15127
 Q2,TSSOP-8_4.4x3mm_P0.65mm_HandSolder,1,FS8205A,C14212

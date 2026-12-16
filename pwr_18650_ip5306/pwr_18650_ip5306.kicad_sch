@@ -3625,6 +3625,421 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Screw_Terminal_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Screw_Terminal_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 2.8702) (xy 0.3302 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 3.048) (xy 0.508 2.2098)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 15.24 30.48)
@@ -3745,7 +4160,7 @@
 		)
 		(uuid "319054ab-157e-4bd6-bd40-cc5610f86c07")
 	)
-	(text "IP5306 power plugin for 2wd_camera_robot_neo\nBoard 78 x 22 mm = MPD BH-18650-PC holder\n\nJ2  1,2 VOUT 5 V (switched)    3,4 GND\n    5,8 3V3 (600 mA)    6 BAT_SENSE (VBAT/2)\n    7 KEY (pull low = press SW2)\n\nBattery: 18650 holder OR J3 Phoenix OR J4 JST PH\n         (one source at a time)\nIP5306: charge up to 2.1 A, boost 5 V up to 2.1 A,\n        charges and powers the robot at the same time\nSW1 ON: Q1 on (5 V out) and LDO_EN high (3V3 on)\nBoost sleeps when load < 45 mA for 32 s:\n        press SW2 or pull J2.7 low to wake it\nDW01A trips at ~150 mV across FS8205A (~3 A)"
+	(text "IP5306 power plugin for 2wd_camera_robot_neo\nBoard 100 x 22 mm: BH-18650-PC holder + 22 mm output end\n\nJ2  1,2 VOUT 5 V (switched)    3,4 GND\n    5,8 3V3 (600 mA)    6 BAT_SENSE (VBAT/2)\n    7 KEY (pull low = press SW2)\n\nBattery: 18650 holder OR J3 Phoenix OR J4 JST PH\n         (one source at a time)\nIP5306: charge up to 2.1 A, boost 5 V up to 2.1 A,\n        charges and powers the robot at the same time\nSW1 ON: Q1 on (5 V out) and LDO_EN high (3V3 on)\nBoost sleeps when load < 45 mA for 32 s:\n        press SW2 or pull J2.7 low to wake it\nDW01A trips at ~150 mV across FS8205A (~3 A)"
 		(exclude_from_sim no)
 		(at 312.42 39.37 0)
 		(effects
@@ -10601,6 +11016,790 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_PowerOnly_6P")
+		(at 327.66 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ef73c428-c620-42a2-8685-cbc22f0adb3f")
+		(property "Reference" "J5"
+			(at 340.36 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5V OUT USB-C"
+			(at 340.36 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder"
+			(at 331.47 137.16 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C283540"
+			(at 330.2 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "S1"
+			(uuid "706219f4-bed6-4b62-a1db-34de82c113d8")
+		)
+		(pin "A12"
+			(uuid "e13c821e-6617-4d89-acaf-b8f21e466316")
+		)
+		(pin "B12"
+			(uuid "6355f832-d292-4b95-af4d-579bacf0134b")
+		)
+		(pin "A9"
+			(uuid "a40bfda1-6567-4502-b967-440a249d33e5")
+		)
+		(pin "B9"
+			(uuid "c3f6880f-225d-4474-95b7-c6f5229168d4")
+		)
+		(pin "A5"
+			(uuid "9adf04e5-0087-4dbb-b0d2-55f5b21a004f")
+		)
+		(pin "B5"
+			(uuid "304ce537-4df1-4c90-aae1-6090be5f0f1d")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 347.98 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "0ce5e6bb-aed6-4b76-9634-dc2f14eb76aa")
+		(property "Reference" "R12"
+			(at 349.885 131.44500000000002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "56K"
+			(at 349.885 133.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 347.98 132.08 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17756"
+			(at 350.52 137.1599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "528ef9a8-820f-4ffc-9b01-07126203f10b")
+		)
+		(pin "2"
+			(uuid "7a7907e9-ec93-471b-b04b-683083d36917")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 358.14 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "37c9ae5d-f258-4923-98ce-194f69d90c6c")
+		(property "Reference" "R13"
+			(at 360.04499999999996 131.44500000000002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "56K"
+			(at 360.04499999999996 133.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 358.14 132.08 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17756"
+			(at 360.68 137.1599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a59e034-98f0-4d50-be16-5215d904ba61")
+		)
+		(pin "2"
+			(uuid "e88d771b-df70-4ff6-9013-7caaff6e2f24")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 375.92 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b26ae34b-cc48-4aaf-9424-6c1816896d0d")
+		(property "Reference" "J6"
+			(at 378.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JST PH OUT"
+			(at 378.46 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
+			(at 375.92 134.62 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C157929"
+			(at 378.46 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ef371bd6-0955-4de2-bfb0-00b83301110a")
+		)
+		(pin "2"
+			(uuid "0acbd7a2-2a79-4aab-9737-60603677296d")
+		)
+		(pin "3"
+			(uuid "93c02e35-a64d-43fd-9fcf-b42fc3c128c6")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 396.24 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2db9abf2-96f4-4391-8270-41cff6ba0ed3")
+		(property "Reference" "J7"
+			(at 393.7 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PHOENIX OUT"
+			(at 393.7 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal"
+			(at 396.24 134.62 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5288763"
+			(at 398.78 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b070b4c-4925-45e1-a4a7-f2fa7ab3bd57")
+		)
+		(pin "2"
+			(uuid "636ba2dc-7857-4b5d-8022-200bb37e3737")
+		)
+		(pin "3"
+			(uuid "80f4d0df-62a3-48fc-827c-71b02c12e35d")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 327.66 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "be6cdb1f-b50d-4cbe-a28a-8d00e7ccc69a")
+		(property "Reference" "#PWR090"
+			(at 327.66 146.05 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 327.66 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f53f9f9-9850-44d0-8eb9-083a9caacf29")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "0ad00708-791e-490a-b065-4a3724c5705b")
+		(property "Reference" "#PWR091"
+			(at 368.3 130.81 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 368.3 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7967712d-b553-48de-9913-559d76b8041f")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "79196e19-4053-4bfe-8819-dcab4a5f5536")
+		(property "Reference" "#PWR092"
+			(at 388.62 130.81 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 388.62 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "67736fbc-37f0-437f-af2a-999fbae6ec4f")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "#PWR092")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 320.04 152.4) (xy 327.66 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d9b7fc-91ff-45bc-9e88-d2b2a692acea")
+	)
+	(wire
+		(pts
+			(xy 342.9 127) (xy 342.9 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad12f13-d683-4c34-a467-1ecf14ce9b34")
+	)
+	(wire
+		(pts
+			(xy 347.98 129.54) (xy 347.98 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4505f42-2cd9-4ba0-918b-60ce7099a00a")
+	)
+	(wire
+		(pts
+			(xy 358.14 129.54) (xy 358.14 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56a3247a-57ef-4e14-8d00-e02b4811cedd")
+	)
+	(wire
+		(pts
+			(xy 342.9 139.7) (xy 347.98 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6563aa6-5bbb-405a-947a-26f5ca363970")
+	)
+	(wire
+		(pts
+			(xy 347.98 139.7) (xy 347.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c041d4-23d8-4d25-9ae7-cf65f896810a")
+	)
+	(wire
+		(pts
+			(xy 342.9 142.24) (xy 358.14 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38144fad-85a9-41c2-93cc-1d468b19aa6c")
+	)
+	(wire
+		(pts
+			(xy 358.14 142.24) (xy 358.14 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a69c3d0-889b-42ab-99f7-5dc597ddb8f9")
+	)
+	(wire
+		(pts
+			(xy 370.84 132.08) (xy 368.3 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb6048c-47e8-47e7-af1c-5411aeac78ab")
+	)
+	(wire
+		(pts
+			(xy 368.3 132.08) (xy 368.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e08f06b4-c563-4502-87a4-c41029fcdd18")
+	)
+	(wire
+		(pts
+			(xy 391.16 132.08) (xy 388.62 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eef4f07d-66c8-49fc-aa06-9a3f212ef711")
+	)
+	(wire
+		(pts
+			(xy 388.62 132.08) (xy 388.62 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5f4ed2d-6e67-4883-94b7-2f2960213bfd")
+	)
+	(wire
+		(pts
+			(xy 370.84 134.62) (xy 365.76 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d756cd1e-c466-4f2a-850d-145203feeb52")
+	)
+	(wire
+		(pts
+			(xy 365.76 134.62) (xy 365.76 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac5ecf8b-d2cc-4901-859a-92cef482aa5c")
+	)
+	(wire
+		(pts
+			(xy 391.16 134.62) (xy 386.08 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe9016d-e3b9-4755-a270-4e3842d97850")
+	)
+	(wire
+		(pts
+			(xy 386.08 134.62) (xy 386.08 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78df3fc3-d424-41f1-9326-6a063402d355")
+	)
+	(wire
+		(pts
+			(xy 370.84 137.16) (xy 368.3 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e16dc33-fdbc-4af4-a00a-64cb12d11628")
+	)
+	(wire
+		(pts
+			(xy 391.16 137.16) (xy 388.62 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63e3b2df-7194-4496-b4ea-0298fa6c5631")
+	)
+	(wire
+		(pts
+			(xy 360.68 152.4) (xy 365.76 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715ff80e-e068-4fa0-b446-7ec3079e6f14")
+	)
+	(wire
+		(pts
+			(xy 365.76 152.4) (xy 386.08 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0e73cb9-57f4-4c81-96a6-346df596ab7d")
+	)
+	(wire
+		(pts
+			(xy 337.82 121.92) (xy 342.9 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd9fa8d2-6981-4fd9-9056-cee4aebc3a24")
+	)
+	(wire
+		(pts
+			(xy 342.9 121.92) (xy 347.98 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5fc642c-28c1-4618-8f44-91e352aff3fc")
+	)
+	(wire
+		(pts
+			(xy 347.98 121.92) (xy 358.14 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "616debb6-ea29-4348-9326-30ebf9a2b618")
+	)
+	(wire
+		(pts
+			(xy 358.14 121.92) (xy 368.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b241e51-31ed-4419-a9f5-a8e87aaef66b")
+	)
+	(wire
+		(pts
+			(xy 368.3 121.92) (xy 388.62 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d50312-8e08-4c56-b0c4-0020cf4071fc")
+	)
+	(junction
+		(at 342.9 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09dce298-769c-49c2-b010-6d1e2cded806")
+	)
+	(junction
+		(at 347.98 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c7bfbb6-f43a-4353-b323-5ce17c78bac8")
+	)
+	(junction
+		(at 358.14 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "394e2a38-b8a9-44c4-97b7-31bab40dc888")
+	)
+	(junction
+		(at 365.76 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e411f275-80bb-4d97-863b-b4b2e1e98d43")
+	)
+	(junction
+		(at 368.3 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6f8e338-6181-4013-bc71-4bfad9d0cfae")
+	)
+	(label "VOUT"
+		(at 337.82 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7189e36-fe44-4392-9146-a14cf9970a92")
+	)
+	(label "3V3"
+		(at 360.68 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68f53876-03cc-4326-a55e-2ac33002561d")
+	)
+	(rectangle
+		(start 312.42 109.22)
+		(end 403.86 167.64)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f803bbfb-4636-4f34-8e93-f05bbe5f6f02")
+	)
+	(text "8  5 V + 3.3 V OUTPUTS"
+		(exclude_from_sim no)
+		(at 313.69 113.03 0.0000)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "43b7e707-9845-4628-88b3-f3a638a27f4e")
+	)
+	(text "J5 is a 5 V source: 56k Rp on CC1/CC2 = default USB power.\nA charger plugged into J5 sees no sink, so it stays off.\nJ6 / J7 pins: 1 = 5 V, 2 = 3.3 V, 3 = GND"
+		(exclude_from_sim no)
+		(at 314.96 157.48 0.0000)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "35b4543e-3046-4a16-9d72-7e46a1799073")
 	)
 	(sheet_instances
 		(path "/"

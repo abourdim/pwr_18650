@@ -1,6 +1,6 @@
-# PWR-18650 v2: TP4056 power plugin with 5 V and 3.3 V
+# PWR-18650 v3: TP4056 power plugin with 5 V and 3.3 V
 
-This is a plug-in power board for `2wd_camera_robot_neo`. It is 100 × 22 mm with 3 mm rounded corners: 78 mm for the MPD BH-18650-PC holder plus a 22 mm output end. The holder sits on top and most parts are on the bottom. The output connectors sit on top of the output end, past the holder.
+This is a plug-in power board for `2wd_camera_robot_neo`. It is 94 × 22 mm with 3 mm rounded corners. Every part sits under the 78 mm battery holder, on the bottom side. The board only goes past the holder at the two ends, where each end has an M3 mounting hole.
 
 ![bottom](docs/render_bottom.png)
 
@@ -16,18 +16,19 @@ This is a plug-in power board for `2wd_camera_robot_neo`. It is 100 × 22 mm wit
 | 3.3 V out | AP2112K-3.3, up to 600 mA, from the switched battery rail (VSW). |
 | Protection | DW01A + FS8205A on the cell, plus Q3 against a battery fitted backwards. |
 
-## Plug J4 (2 × 4, 2.54 mm)
+## Plug J4 (1 × 5, 2.54 mm)
 
-The plug sits in the same position, with the same pinout, as on the IP5306 board, where it is also J4.
+One row, one pin per signal. The same pinout is used on both power boards, so either one plugs into the same socket. The silkscreen names every pin.
 
-| Pin | Signal | Pin | Signal |
-|---|---|---|---|
-| 1 | 5 V | 2 | 5 V |
-| 3 | GND | 4 | GND |
-| 5 | 3V3 | 6 | BAT_SENSE = VBAT / 2 |
-| 7 | CHRG# (open drain, low = charging) | 8 | 3V3 |
+| Pin | Signal |
+|---|---|
+| 1 | 5 V |
+| 2 | GND |
+| 3 | 3V3 |
+| 4 | CHRG# (open drain, low = charging) |
+| 5 | BAT_SENSE = VBAT / 2 |
 
-## Output connectors (top side, on the output end)
+## Output connectors
 
 All three are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J4: about 1 A in total from the MT3608.
 
@@ -37,7 +38,7 @@ All three are on the switched rails, so SW1 turns them off with the plug. The 5 
 | **J6 JST PH** 3-pin, 2.0 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
 | **J7 Phoenix** 3-pin, 2.54 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
 
-The silkscreen marks 5V, 3V3 and G at each pin. These outputs are 3-pin, so a 2-pin battery lead cannot go into them by mistake. R15 and R16 are on the bottom side under the output end. J1, the USB-C on the bottom next to the plug, is still the charging input.
+The silkscreen marks 5V, 3V3 and G at each pin. These outputs are 3-pin, so a 2-pin battery lead cannot go into them by mistake. J5, J6 and J7 are on the top edge. J1, the charging input, is on the bottom edge and marked CHARGE; J5 is marked 5V OUT.
 
 ## Part numbers
 
@@ -65,11 +66,11 @@ KiCad renumbered the parts by position on 2026-12-16, so the numbers no longer m
 
 - **5 V current:** about 1 A is the limit from one cell. The boost draws about 1.7 A from a 3.3 V cell at that load. The power tracks are 0.6 mm wide.
 - **ON side of SW1:** check with a meter which slider position connects COM to pin 2. That position is ON.
-- **Through-hole pins under the holder:** J2, J3, J4 and SW1 are through-hole parts whose pins come out on the top side, under the battery holder. Trim them flush before you fit the holder.
+- **Through-hole pins under the holder.** J1 to J7 and SW1 all have through-hole pins or shell tabs that come out on the top side, under the battery holder. Trim them flush before you fit the holder.
 - **Hand soldering.** Every SMD part uses a hand-solder footprint with longer pads, including the FS8205A (Q4). The TP4056 (U2) exposed pad has thermal vias, so you can solder it from the other side.
 - **Rounded corners.** The board corners have a 3 mm radius, so the board is safe for kids to handle.
-- **Mounting holes.** The two 3.2 mm holes of the battery holder go through the board, 55.6 mm apart. Each has 3 mm of clear space on the bottom side, marked by a silkscreen ring, for an M3 nut or standoff. The holder floor has the same holes, so an M3 screw can go from inside the holder through the board into a standoff.
-- **3D models:** the inductor uses the Bourns SRN6045 model (same 6 × 6 × 4.5 mm size) and the holder uses the MPD BH-18650-PC2 model, both from the KiCad library.
+- **Mounting holes.** There are three M3 (3.2 mm) holes on the centre line: one at the middle of the holder, for the holder's own centre hole, and one in each end past the holder, 86.5 mm apart. Each has 3.2 mm of copper-free space and a silkscreen ring on the bottom, for a nut or standoff.
+- **3D models:** the inductor uses the Bourns SRN6045 model (same 6 × 6 × 4.5 mm size) and the holder uses the MPD BH-18650-PC2 model, both from the KiCad library. The holder model shows its own two floor holes; the board has the single centre hole of your holder instead.
 
 ## Parts to double-check before ordering
 

@@ -1,5 +1,5 @@
 ﻿Designator,Footprint,Quantity,Value,LCSC Part #
-BT1,BatteryHolder_MPD_BH-18650-PC,1,18650 holder,C5339083
+BT1,BatteryHolder_18650_CentreHole_M3,1,18650 holder,C5339083
 "C1, C5, C6, C7, C8, C9",0805,6,10uF 10V,C386085
 "C10, C11",0805,2,100nF,C314285
 "C2, C3, C4",0805,3,22uF,C29277
@@ -9,7 +9,7 @@ D4,0805,1,RED,C7496834
 J1,USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder,1,USB_C_PowerOnly_6P,C283540
 J2,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,PHOENIX,C5188442
 J3,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,JST PH,C173752
-J4,PinHeader_2x04_P2.54mm_Vertical,1,PWR_PLUG 2x04,
+J4,PinHeader_1x05_P2.54mm_Vertical,1,PWR_PLUG 1x05,
 J5,USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder,1,5V OUT USB-C,C283540
 J6,JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal,1,JST PH OUT,C157929
 J7,"TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal",1,PHOENIX OUT,C5288763

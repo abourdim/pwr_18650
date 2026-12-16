@@ -12009,8 +12009,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 375.92 134.62 0)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 375.92 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12019,7 +12019,7 @@
 		(fields_autoplaced no)
 		(uuid "4c730262-53d4-4335-a954-06222af0f5ac")
 		(property "Reference" "J6"
-			(at 378.46 142.24 0)
+			(at 378.46 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12027,8 +12027,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "JST PH OUT"
-			(at 378.46 144.78 0)
+		(property "Value" "JST PH 5V"
+			(at 378.46 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12036,8 +12036,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pwr18650:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
-			(at 375.92 134.62 0.0000)
+		(property "Footprint" "pwr18650:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 375.92 132.08 0.0000)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12045,8 +12045,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C157929"
-			(at 378.46 139.6999 0)
+		(property "LCSC" "C173752"
+			(at 375.92 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12060,9 +12060,6 @@
 		(pin "2"
 			(uuid "7ce983e2-e6fe-4392-8b38-c509e16922f5")
 		)
-		(pin "3"
-			(uuid "a23c0a03-fba6-4e59-b243-8ae0d2fb6a41")
-		)
 		(instances
 			(project "pwr_18650_tp4056"
 				(path "/7f4d8b19-210c-439e-b81a-63386b5987cc"
@@ -12073,8 +12070,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 396.24 134.62 0)
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 396.24 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12083,7 +12080,7 @@
 		(fields_autoplaced no)
 		(uuid "1174c519-9abb-4ee8-8682-37f8061edb7f")
 		(property "Reference" "J7"
-			(at 393.7 142.24 0)
+			(at 398.78 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12091,8 +12088,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PHOENIX OUT"
-			(at 393.7 144.78 0)
+		(property "Value" "PHOENIX 5V"
+			(at 398.78 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12100,8 +12097,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal"
-			(at 396.24 134.62 0.0000)
+		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+			(at 396.24 132.08 0.0000)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12109,8 +12106,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5288763"
-			(at 398.78 139.6999 0)
+		(property "LCSC" "C5188442"
+			(at 396.24 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12123,9 +12120,6 @@
 		)
 		(pin "2"
 			(uuid "a9383dd8-9d67-45cc-97e4-fb560707c66a")
-		)
-		(pin "3"
-			(uuid "0f5431f3-0b6e-4acc-953a-63cb3c6986e8")
 		)
 		(instances
 			(project "pwr_18650_tp4056"
@@ -12179,7 +12173,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 368.3 137.16 0)
+		(at 368.3 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12188,7 +12182,7 @@
 		(fields_autoplaced no)
 		(uuid "0a9309c9-9271-4d39-a4d4-816ffdd3f771")
 		(property "Reference" "#PWR091"
-			(at 368.3 130.81 0.0000)
+			(at 368.3 128.27 0.0000)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12198,7 +12192,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 368.3 142.24 0)
+			(at 368.3 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12220,7 +12214,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 388.62 137.16 0)
+		(at 388.62 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12229,7 +12223,7 @@
 		(fields_autoplaced no)
 		(uuid "c182cb40-4396-477f-bec3-8e34343771a1")
 		(property "Reference" "#PWR092"
-			(at 388.62 130.81 0.0000)
+			(at 388.62 128.27 0.0000)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12239,7 +12233,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 388.62 142.24 0)
+			(at 388.62 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12379,49 +12373,13 @@
 		)
 		(uuid "2c529025-0a72-473e-b96f-81c81fe3e22c")
 	)
+	
+	
+	
+	
 	(wire
 		(pts
-			(xy 370.84 134.62) (xy 365.76 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9147710-4800-4623-924d-35680291b5fd")
-	)
-	(wire
-		(pts
-			(xy 365.76 134.62) (xy 365.76 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3ac7f20-3ac9-4a06-a761-48cfc041f028")
-	)
-	(wire
-		(pts
-			(xy 391.16 134.62) (xy 386.08 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c4727df-9ca7-4aaf-b7df-58b237cef002")
-	)
-	(wire
-		(pts
-			(xy 386.08 134.62) (xy 386.08 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2382cee8-6f1f-412a-9125-6dfc951d109e")
-	)
-	(wire
-		(pts
-			(xy 370.84 137.16) (xy 368.3 137.16)
+			(xy 370.84 134.62) (xy 368.3 134.62)
 		)
 		(stroke
 			(width 0)
@@ -12431,7 +12389,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 137.16) (xy 388.62 137.16)
+			(xy 391.16 134.62) (xy 388.62 134.62)
 		)
 		(stroke
 			(width 0)
@@ -12439,26 +12397,8 @@
 		)
 		(uuid "359e1f37-cb99-4367-a722-d569c7e5d181")
 	)
-	(wire
-		(pts
-			(xy 360.68 152.4) (xy 365.76 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c73f9854-b5c0-4967-8115-c0c2aec76a3a")
-	)
-	(wire
-		(pts
-			(xy 365.76 152.4) (xy 386.08 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27f3ccf9-95d3-4280-bba6-fe9b65f03de5")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 337.82 121.92) (xy 342.9 121.92)
@@ -12527,12 +12467,7 @@
 		(color 0 0 0 0)
 		(uuid "7b3c86f3-2a17-4949-9e7a-146a9e2d2499")
 	)
-	(junction
-		(at 365.76 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c059561-3183-4efd-81fd-a7c209ed894e")
-	)
+	
 	(junction
 		(at 368.3 121.92)
 		(diameter 0)
@@ -12550,7 +12485,7 @@
 		(uuid "b03913d9-72aa-4369-97ce-c25d4ac59564")
 	)
 	(label "3V3"
-		(at 360.68 152.4 180)
+		(at 360.68 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12699,6 +12634,296 @@
 			(justify left bottom)
 		)
 		(uuid "4488e6e5-97b5-4d54-9bbe-61c8524d0f4f")
+	)
+	(wire
+		(pts
+			(xy 360.68 149.86) (xy 365.76 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61995121-eb52-4cf3-9949-ec2c20664ad6")
+	)
+	(wire
+		(pts
+			(xy 365.76 149.86) (xy 370.84 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e77f99ae-941c-4853-9950-90164d7f50ec")
+	)
+	(wire
+		(pts
+			(xy 365.76 149.86) (xy 365.76 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bebff90-4f85-4d87-9858-c4d717095fe1")
+	)
+	(wire
+		(pts
+			(xy 365.76 147.32) (xy 386.08 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a7eab4c-a190-44d7-9ab4-2b37d8547e59")
+	)
+	(wire
+		(pts
+			(xy 386.08 147.32) (xy 386.08 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b5fca5-637c-4ad6-ba17-2e5b953d7cdf")
+	)
+	(wire
+		(pts
+			(xy 386.08 149.86) (xy 391.16 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd5457a5-db2f-4811-8507-8e7ccdf65f92")
+	)
+	(wire
+		(pts
+			(xy 370.84 152.4) (xy 368.3 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dccde0a-36f8-4da4-8191-0843fc984ddc")
+	)
+	(wire
+		(pts
+			(xy 391.16 152.4) (xy 388.62 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0792a9b2-4bf9-4894-97dd-a0771aa40973")
+	)
+	(junction
+		(at 365.76 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b822c1f9-330c-49e8-b8a0-ee152a4ebef6")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 375.92 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "6c28c83f-68d7-49ce-ae35-76d08b1cc484")
+		(property "Reference" "J8"
+			(at 378.46 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JST PH 3V3"
+			(at 378.46 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 375.92 149.86 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C173752"
+			(at 375.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "40a68eae-82c8-45b5-86cb-deb15748a402")
+		)
+		(pin "2"
+			(uuid "51b6c86d-294f-4575-8020-bdf017c22a35")
+		)
+		(instances
+			(project "pwr_18650_tp4056"
+				(path "/7f4d8b19-210c-439e-b81a-63386b5987cc"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 396.24 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2ceda31e-e7c6-4351-8b19-ad0c1b1a4660")
+		(property "Reference" "J9"
+			(at 398.78 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PHOENIX 3V3"
+			(at 398.78 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+			(at 396.24 149.86 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5188442"
+			(at 396.24 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d02a6f5f-8366-4a81-a711-bcca9f7fdf29")
+		)
+		(pin "2"
+			(uuid "fce74a22-01f4-433d-b954-a25eafa36af5")
+		)
+		(instances
+			(project "pwr_18650_tp4056"
+				(path "/7f4d8b19-210c-439e-b81a-63386b5987cc"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "304ae01d-7ba4-4021-a823-e86b5751777d")
+		(property "Reference" "#PWR093"
+			(at 368.3 146.05 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 368.3 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d21bc1e-4e2f-4fd3-9e0e-c60dcdd53477")
+		)
+		(instances
+			(project "pwr_18650_tp4056"
+				(path "/7f4d8b19-210c-439e-b81a-63386b5987cc"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "bcf8c210-2ef8-41af-af3b-128837940e3d")
+		(property "Reference" "#PWR094"
+			(at 388.62 146.05 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 388.62 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3eb31fe8-7b78-48ef-8610-ea0f14fc06c7")
+		)
+		(instances
+			(project "pwr_18650_tp4056"
+				(path "/7f4d8b19-210c-439e-b81a-63386b5987cc"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"

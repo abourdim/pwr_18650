@@ -30,15 +30,17 @@ One row, one pin per signal. The same pinout is used on both power boards, so ei
 
 ## Output connectors
 
-All three are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J4: about 1 A in total from the MT3608.
+All five are on the switched rails, so SW1 turns them off with the plug. The 5 V current is shared with plug J4: about 1 A in total from the MT3608.
 
 | Connector | Pins |
 |---|---|
 | **J5 USB-C** (5 V out) | VBUS = 5 V. R15 and R16 (56 kΩ) on CC1 and CC2 tell a phone or USB device it may draw default USB power. A charger plugged in here by mistake sees no device and stays off. |
-| **J6 JST PH** 3-pin, 2.0 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
-| **J7 Phoenix** 3-pin, 2.54 mm | 1 = 5 V, 2 = 3.3 V, 3 = GND |
+| **J6 JST PH** 2-pin, 2.0 mm | 1 = 5 V, 2 = GND |
+| **J7 Phoenix** 2-pin, 2.54 mm | 1 = 5 V, 2 = GND |
+| **J8 JST PH** 2-pin, 2.0 mm | 1 = 3.3 V, 2 = GND |
+| **J9 Phoenix** 2-pin, 2.54 mm | 1 = 3.3 V, 2 = GND |
 
-The silkscreen marks 5V, 3V3 and G at each pin. These outputs are 3-pin, so a 2-pin battery lead cannot go into them by mistake. J5, J6 and J7 are on the top edge. J1, the charging input, is on the bottom edge and marked CHARGE; J5 is marked 5V OUT.
+The silkscreen marks 5V or 3V3, and G, at each pin. J5 to J9 are on the top edge, 5 V ones first. **Careful:** the outputs use the same 2-pin connectors and pin order as the battery inputs, so a battery lead also fits an output. Never plug the battery into an output: on J8 or J9 it would put up to 4.2 V on the 3.3 V rail. J1, the charging input, is on the bottom edge and marked CHARGE; J5 is marked 5V OUT.
 
 ## Part numbers
 
@@ -66,7 +68,8 @@ KiCad renumbered the parts by position on 2026-12-16, so the numbers no longer m
 
 - **5 V current:** about 1 A is the limit from one cell. The boost draws about 1.7 A from a 3.3 V cell at that load. The power tracks are 0.6 mm wide.
 - **ON side of SW1:** check with a meter which slider position connects COM to pin 2. That position is ON.
-- **Through-hole pins under the holder.** J1 to J7 and SW1 all have through-hole pins or shell tabs that come out on the top side, under the battery holder. Trim them flush before you fit the holder.
+- **Through-hole pins under the holder.** J1 to J9 and SW1 all have through-hole pins or shell tabs that come out on the top side, under the battery holder. Trim them flush before you fit the holder.
+- **Inductor position.** L1 sits in the middle of the board, next to the centre hole, to leave the top edge free for the five outputs.
 - **Hand soldering.** Every SMD part uses a hand-solder footprint with longer pads, including the FS8205A (Q4). The TP4056 (U2) exposed pad has thermal vias, so you can solder it from the other side.
 - **Rounded corners.** The board corners have a 3 mm radius, so the board is safe for kids to handle.
 - **Mounting holes.** There are three M3 (3.2 mm) holes on the centre line: one at the middle of the holder, for the holder's own centre hole, and one in each end past the holder, 86.5 mm apart. Each has 3.2 mm of copper-free space and a silkscreen ring on the bottom, for a nut or standoff.

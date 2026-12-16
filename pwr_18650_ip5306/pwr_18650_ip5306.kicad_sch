@@ -11,6 +11,235 @@
 		(company "2wd_camera_robot_neo")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Battery_Management:DW01A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4160,7 +4389,7 @@
 		)
 		(uuid "319054ab-157e-4bd6-bd40-cc5610f86c07")
 	)
-	(text "IP5306 power plugin for 2wd_camera_robot_neo\nBoard 100 x 22 mm: BH-18650-PC holder + 22 mm output end\n\nJ2  1,2 VOUT 5 V (switched)    3,4 GND\n    5,8 3V3 (600 mA)    6 BAT_SENSE (VBAT/2)\n    7 KEY (pull low = press SW2)\n\nBattery: 18650 holder OR J3 Phoenix OR J4 JST PH\n         (one source at a time)\nIP5306: charge up to 2.1 A, boost 5 V up to 2.1 A,\n        charges and powers the robot at the same time\nSW1 ON: Q1 on (5 V out) and LDO_EN high (3V3 on)\nBoost sleeps when load < 45 mA for 32 s:\n        press SW2 or pull J2.7 low to wake it\nDW01A trips at ~150 mV across FS8205A (~3 A)"
+	(text "IP5306 power plugin for 2wd_camera_robot_neo\nBoard 94 x 22 mm, R3 corners: parts under the holder,\n  M3 hole at the holder centre + one in each end\n\nJ4 1x05: 1 VOUT 5 V (switched)  2 GND  3 3V3 (600 mA)\n         4 KEY (pull low = press SW2)  5 BAT_SENSE (VBAT/2)\n\nBattery: 18650 holder OR J3 Phoenix OR J2 JST PH\n         (one source at a time)\nIP5306: charge up to 2.1 A, boost 5 V up to 2.1 A,\n        charges and powers the robot at the same time\nSW1 ON: Q1 on (5 V out) and LDO_EN high (3V3 on)\nBoost sleeps when load < 45 mA for 32 s:\n        press SW2 or pull J4.4 low to wake it\nDW01A trips at ~150 mV across FS8205A (~3 A)"
 		(exclude_from_sim no)
 		(at 312.42 39.37 0)
 		(effects
@@ -4384,12 +4613,6 @@
 		(uuid "7cbfd748-f2af-4d02-b9e7-bca37d7f85a6")
 	)
 	(junction
-		(at 223.52 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "843fec9e-f2ab-4736-81a8-4eacc020092b")
-	)
-	(junction
 		(at 292.1 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4486,12 +4709,6 @@
 		(uuid "e3ab03fc-a11c-40c7-8823-fb98c66c58d2")
 	)
 	(junction
-		(at 195.58 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4ea94b6-37e7-4105-bf6a-7aebd8bb01e4")
-	)
-	(junction
 		(at 96.52 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4550,16 +4767,6 @@
 			(type default)
 		)
 		(uuid "0ae9f33b-cea2-4611-906b-c73d5ca7ce59")
-	)
-	(wire
-		(pts
-			(xy 251.46 160.02) (xy 251.46 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b2aa69d-2641-4ba9-aedd-76521140792f")
 	)
 	(wire
 		(pts
@@ -4743,16 +4950,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 144.78) (xy 205.74 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2aedaab1-6427-4bac-8f24-d825561933c2")
-	)
-	(wire
-		(pts
 			(xy 251.46 53.34) (xy 259.08 53.34)
 		)
 		(stroke
@@ -4830,16 +5027,6 @@
 			(type default)
 		)
 		(uuid "366324a7-6aad-465e-92fd-fdfadcc6dc58")
-	)
-	(wire
-		(pts
-			(xy 241.3 139.7) (xy 241.3 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "386c5d21-4fb0-435c-b6e5-d1f73d73c409")
 	)
 	(wire
 		(pts
@@ -4953,16 +5140,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 144.78) (xy 205.74 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4442dde2-062c-4815-9eab-62f275560098")
-	)
-	(wire
-		(pts
 			(xy 63.5 142.24) (xy 63.5 167.64)
 		)
 		(stroke
@@ -4990,16 +5167,6 @@
 			(type default)
 		)
 		(uuid "46cbeb80-eb56-4771-8b12-73c65fbf635e")
-	)
-	(wire
-		(pts
-			(xy 205.74 160.02) (xy 251.46 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ede769-51f4-43e7-a5c7-391c792da8cc")
 	)
 	(wire
 		(pts
@@ -5153,16 +5320,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 144.78) (xy 238.76 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72394f8e-6c8a-4d21-aa4d-21c982f9981f")
-	)
-	(wire
-		(pts
 			(xy 111.76 170.18) (xy 111.76 167.64)
 		)
 		(stroke
@@ -5220,16 +5377,6 @@
 			(type default)
 		)
 		(uuid "7a4df5f2-765e-43fd-a2bb-99d3dc268880")
-	)
-	(wire
-		(pts
-			(xy 238.76 147.32) (xy 243.84 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b4635c9-a5c6-4191-bdac-05ff9e1e007d")
 	)
 	(wire
 		(pts
@@ -5300,16 +5447,6 @@
 			(type default)
 		)
 		(uuid "83007fca-89bd-49c5-a1a0-048c6acb3c7c")
-	)
-	(wire
-		(pts
-			(xy 223.52 134.62) (xy 223.52 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84b46d6a-481a-4809-8701-8fc2f649328b")
 	)
 	(wire
 		(pts
@@ -5613,16 +5750,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 142.24) (xy 243.84 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb2091cd-9792-4c1d-a2a4-f1cdf18a2bf8")
-	)
-	(wire
-		(pts
 			(xy 96.52 40.64) (xy 104.14 40.64)
 		)
 		(stroke
@@ -5913,16 +6040,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 139.7) (xy 241.3 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3433798-f288-4931-8b5c-6d307445e7d7")
-	)
-	(wire
-		(pts
 			(xy 106.68 73.66) (xy 106.68 76.2)
 		)
 		(stroke
@@ -5961,16 +6078,6 @@
 		)
 		(uuid "f9e59ac2-4f5b-4f76-9bad-4b865642da9b")
 	)
-	(wire
-		(pts
-			(xy 241.3 134.62) (xy 223.52 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbcc3f4a-a110-45db-a191-64ffc30beec5")
-	)
 	(label "3V3"
 		(at 220.98 144.78 0)
 		(effects
@@ -6001,16 +6108,6 @@
 		)
 		(uuid "4aa92b45-c517-46a0-a67a-26070efd0d29")
 	)
-	(label "BAT_SENSE"
-		(at 226.06 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6d3b437d-2c7c-4fc4-97d3-e78e4653f255")
-	)
 	(label "VBAT"
 		(at 55.88 124.46 0)
 		(effects
@@ -6020,16 +6117,6 @@
 			(justify left bottom)
 		)
 		(uuid "9b015e0e-a587-4775-a255-6dd851a43b9c")
-	)
-	(label "3V3"
-		(at 243.84 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aaa76b09-9555-4cb9-948a-de6b8c2171a7")
 	)
 	(label "BAT_N"
 		(at 33.02 167.64 0)
@@ -7363,70 +7450,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 243.84 142.24 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6418c428-440f-4242-94f1-b44091e6bb26")
-		(property "Reference" "#PWR019"
-			(at 250.19 142.24 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 238.76 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 243.84 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40094b0b-c19a-4f8b-9758-09464f679e5f")
-		)
-		(instances
-			(project "pwr_18650_ip5306"
-				(path "/cda91b65-217f-4875-983d-2581af83e42b"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 68.58 139.7 0)
 		(unit 1)
@@ -8187,91 +8210,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
-		(at 231.14 142.24 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8eeca494-7103-4bc1-9a6c-d84a203976b6")
-		(property "Reference" "J4"
-			(at 228.6 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PWR_PLUG 2x04"
-			(at 228.6 131.445 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pwr18650:PinHeader_2x04_P2.54mm_Vertical"
-			(at 231.14 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eca428c2-3c61-452d-8201-695e4e0c5577")
-		)
-		(pin "3"
-			(uuid "7e40a0dd-be94-4878-934d-94e1699a5be3")
-		)
-		(pin "5"
-			(uuid "bc37c837-a379-42ea-9945-f3581ad9f676")
-		)
-		(pin "7"
-			(uuid "99956303-9880-41a4-8db6-4086d0b3562e")
-		)
-		(pin "2"
-			(uuid "6ca48802-47e0-42f3-b392-04f84fa300c3")
-		)
-		(pin "4"
-			(uuid "17aa26c8-28cd-477e-a392-cbcb79630e6e")
-		)
-		(pin "6"
-			(uuid "b429b6aa-5714-43fe-95a4-6b2164387b36")
-		)
-		(pin "8"
-			(uuid "660a225b-323b-4386-a3fc-ef5f10347d58")
-		)
-		(instances
-			(project "pwr_18650_ip5306"
-				(path "/cda91b65-217f-4875-983d-2581af83e42b"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 60.96 162.56 0)
 		(unit 1)
@@ -9020,7 +8958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pwr18650:BatteryHolder_MPD_BH-18650-PC"
+		(property "Footprint" "pwr18650:BatteryHolder_18650_CentreHole_M3"
 			(at 45.72 141.224 90)
 			(effects
 				(font
@@ -11800,6 +11738,112 @@
 			(justify left top)
 		)
 		(uuid "35b4543e-3046-4a16-9d72-7e46a1799073")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 231.14 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8eeca494-7103-4bc1-9a6c-d84a203976b6")
+		(property "Reference" "J4"
+			(at 228.6 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_PLUG 1x05"
+			(at 228.6 133.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pwr18650:PinHeader_1x05_P2.54mm_Vertical"
+			(at 231.14 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 231.14 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3141e436-262e-466c-8e8f-0f8ece3dd625")
+		)
+		(pin "2"
+			(uuid "5d5fedeb-5019-449c-bfec-90ac04769516")
+		)
+		(pin "3"
+			(uuid "40e9cfb2-f285-426b-8a14-df78b71a5809")
+		)
+		(pin "4"
+			(uuid "4372eab3-89c8-40e8-8b78-36fe8b6fb19f")
+		)
+		(pin "5"
+			(uuid "7bf80d9c-7f7f-4e85-a286-93520917c896")
+		)
+		(instances
+			(project "pwr_18650_ip5306"
+				(path "/cda91b65-217f-4875-983d-2581af83e42b"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 149.86) (xy 218.44 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f0de95-cb55-462c-b6f3-c0255446d0aa")
+	)
+	(label "BAT_SENSE"
+		(at 218.44 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c024b03b-5c75-4df1-893d-ccab2ded0fb5")
+	)
+	(label "BAT_SENSE"
+		(at 195.58 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e36dffee-1607-4268-b32f-602a927d12e2")
 	)
 	(sheet_instances
 		(path "/"

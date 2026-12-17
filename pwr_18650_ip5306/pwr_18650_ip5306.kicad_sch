@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "PWR-18650 IP5306 power plugin")
-		(date "2026-12-16")
+		(date "2026-12-17")
 		(rev "v1")
 		(company "workshop-diy")
 	)

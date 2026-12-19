@@ -2,7 +2,9 @@
 
 A plug-in power board for `2wd_camera_robot_neo`. It runs from two 18650 cells in series (2S, 6.0–8.4 V). An LM2596 buck converter makes 5 V, and an AP2112 makes 3.3 V from that 5 V. It uses the same J7 plug as the IP5306 board, so either board fits the same socket.
 
-**Status: v0, schematic done, board not started.** The project began on 2026-12-19 as a copy of `pwr_18650_ip5306` v1. The schematic has been redrawn for this board: ERC finds 0 violations. The `.kicad_pcb` is **still the IP5306 v1 layout** and does not match the schematic yet. See "Next steps".
+![bottom](docs/render_bottom.png)
+
+**Status: v0, schematic and board done, not ordered yet.** The project began on 2026-12-19 as a copy of `pwr_18650_ip5306` v1. ERC finds 0 violations. DRC finds 0 unconnected items and 0 mismatches with the schematic; the 26 warnings left are silkscreen from the footprints themselves (connector outlines over pads or past the board edge), the same kind the IP5306 board has. Some parts still need LCSC numbers: see "Parts to choose before ordering".
 
 **No QFN parts.** Every IC is SOP/ESOP, SOT-23 or TO-263, so the whole board can be hand-soldered. The charger (U1) is an ESOP-8. Like the IP5306 on the first board, its ground is the exposed pad, soldered from the other side through the thermal vias.
 
@@ -44,7 +46,7 @@ As on the IP5306 board, all of them are switched by SW1.
 
 ## External on/off switch: J10 / J11
 
-A chassis switch can plug into **J10** (JST PH 2-pin, 2.0 mm) or **J11** (Phoenix 2-pin, 2.54 mm). Pin 1 = BUCK_OFF and pin 2 = GND, and the silkscreen should say so.
+A chassis switch can plug into **J10** (JST PH 2-pin, 2.0 mm) or **J11** (Phoenix 2-pin, 2.54 mm). Pin 1 = BUCK_OFF (marked SW) and pin 2 = GND (marked G).
 
 - Closing the switch turns the board ON, exactly like SW1 in its ON position.
 - J10, J11 and SW1 are all in parallel: the board is on when **any** of them is closed. Leave SW1 OFF when you use an external switch.
@@ -77,6 +79,17 @@ A chassis switch can plug into **J10** (JST PH 2-pin, 2.0 mm) or **J11** (Phoeni
 - C10 and C12 are 220 µF electrolytics. The output cap must be low-ESR electrolytic, not ceramic alone: the LM2596 needs some ESR to stay stable.
 - R14 (100K) pulls ON/OFF up to VBAT, so the buck is off. SW1 in the ON position, or a switch closed on J10 or J11, pulls it to GND.
 
+## Board
+
+- **94 × 46 mm**, 2 layers, 3 mm rounded corners. Same length as the IP5306 board, twice as wide.
+- **Top side:** only the two 18650 holders, side by side. BT1 (top cell) is on the upper half, BT2 (bottom cell) on the lower half, turned 180°, so the link between the two cells (BAT_M) is short, at the right-hand end.
+- **Bottom side:** every other part. Outputs along the top edge as on the IP5306 board (J4 USB-C 5 V, J2/J3 5 V, J8/J9 3.3 V). Along the bottom edge: J5 2S pack, J1 USB-C charge, J11/J10 external switch, SW1.
+- **Mounting:** M3 holes at both ends on the centre line, 86.5 mm apart, as on the IP5306 board, plus each holder's centre hole.
+- **J7** sits on the centre line in the same place relative to the end holes as on the IP5306 board, so the board plugs into the same socket.
+- **Tracks:** power nets 0.8 mm, GND 0.4 mm, 3.3 V 0.4 mm, signals 0.25 mm; GND pours on both sides. Routed with Freerouting.
+- **Through-hole pins under the holders** (J7 and the connectors) must be trimmed flush on the top side before fitting the holders.
+- **Silkscreen:** reference numbers are hidden, as on the IP5306 board. Use the BOM and `docs/` renders to find parts; the connectors, LEDs and switch are labelled.
+
 ## Things to know
 
 - **Low-battery headroom.** The LM2596 needs about 1.5 V above its output. The 5 V holds down to about 6.5 V on the pack (3.25 V per cell). Below that, 5 V sags until the protection cuts off at 2.90 V per cell.
@@ -101,17 +114,17 @@ The schematic has LCSC numbers for the parts reused from the IP5306 board at the
 
 ## Next steps
 
-1. Board: an outline for two 18650 holders side by side, placement, routing. Then KiCad's "Update PCB from Schematic", DRC, renders and production files.
-2. Fill in the missing LCSC numbers.
+1. Fill in the missing LCSC numbers, then regenerate `production/` with the Fabrication Toolkit plugin.
+2. Check the 3D fit of the holders and the J7 position against the robot before ordering.
 3. Update the robot firmware for BAT_SENSE = VBAT / 3.
 
 ## Files
 
-- `pwf_2_18650_lm2596.kicad_sch`: the new schematic (KiCad 9)
-- `pwf_2_18650_lm2596.kicad_pcb`: still the IP5306 v1 board, to be redone
+- `pwf_2_18650_lm2596.kicad_sch`: schematic (KiCad 9)
+- `pwf_2_18650_lm2596.kicad_pcb`: board
 - `kicad_parts/`: project symbols (LP28400A, HY2120 and HY2213 added) and footprints (TO-263-5, SRR1260, SMA, 6.3 × 7.7 electrolytic and 1206 added; the ESOP-8 reuses the IP5306's HSOP-8 thermal-via footprint) and 3D models
-- `docs/`: schematic PDF
-- `production/`: empty for now
+- `docs/`: schematic PDF and renders
+- `production/`: JLCPCB Gerbers zip, BOM, positions (made by the Fabrication Toolkit plugin; parts without an LCSC number have an empty LCSC column)
 
 ## Part numbers
 

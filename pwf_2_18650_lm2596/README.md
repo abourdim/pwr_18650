@@ -15,6 +15,7 @@ A plug-in power board for `2wd_camera_robot_neo`. It runs from two 18650 cells i
 | Balancing | One **HY2213-BB3A** per cell (U5, U6). When a cell reaches 4.20 V, it bleeds about 42 mA through an AO3400A and a 100 Ω resistor, until the other cell catches up. |
 | Protection | **HY2120-CB** (U2) + **FS8205A** (Q1) on the pack minus: overcharge 4.28 V, overdischarge 2.90 V per cell, over-current about 5 A, short circuit. |
 | 5 V out | **LM2596S-5.0** buck (U3), up to about 2 A. SW1 turns it on and off through its ON/OFF pin. |
+| External switch | **J10 JST PH** and **J11 Phoenix**, 2-pin each, wired across SW1, for a switch on the chassis. |
 | 3.3 V out | **AP2112K-3.3** (U4), up to 600 mA, fed from the 5 V rail, so SW1 turns it off too. |
 | Indicators | D2 (red) is on while charging, off when full, and blinks when no battery is there. D4 (green) is on when 5 V is on. |
 | BAT_SENSE | J7 pin 5 = VBAT / 3 (200K / 100K): 2.8 V at a full pack. |
@@ -41,6 +42,15 @@ As on the IP5306 board, all of them are switched by SW1.
 | **J8 JST PH** 2-pin, 2.0 mm | 1 = 3.3 V, 2 = GND |
 | **J9 Phoenix** 2-pin, 2.54 mm | 1 = 3.3 V, 2 = GND |
 
+## External on/off switch: J10 / J11
+
+A chassis switch can plug into **J10** (JST PH 2-pin, 2.0 mm) or **J11** (Phoenix 2-pin, 2.54 mm). Pin 1 = BUCK_OFF and pin 2 = GND, and the silkscreen should say so.
+
+- Closing the switch turns the board ON, exactly like SW1 in its ON position.
+- J10, J11 and SW1 are all in parallel: the board is on when **any** of them is closed. Leave SW1 OFF when you use an external switch.
+- Use a plain on/off switch with no power on it. Only about 0.1 mA flows, so any small toggle or slide switch will do.
+- Never plug a battery or an output lead into J10 or J11. They use the same connectors, and putting 5 V or 8.4 V on pin 1 would turn the board off.
+
 ## How the parts are set
 
 **LP28400A charger (U1).** These follow the datasheet's ESOP-8 typical application circuit.
@@ -65,7 +75,7 @@ As on the IP5306 board, all of them are switched by SW1.
 - The 5 V version needs FB tied to 5 V.
 - L2 is 33 µH, at least 3 A, 12 × 12 mm. D3 is an SS34 Schottky.
 - C10 and C12 are 220 µF electrolytics. The output cap must be low-ESR electrolytic, not ceramic alone: the LM2596 needs some ESR to stay stable.
-- R14 (100K) pulls ON/OFF up to VBAT, so the buck is off. SW1 in the ON position pulls it to GND.
+- R14 (100K) pulls ON/OFF up to VBAT, so the buck is off. SW1 in the ON position, or a switch closed on J10 or J11, pulls it to GND.
 
 ## Things to know
 
@@ -87,6 +97,7 @@ The schematic has LCSC numbers for the parts reused from the IP5306 board at the
 - 100 nF at least 25 V (C6–C9, C15), 10 nF (C3)
 - Resistors: 0.05 Ω 1206, 47K, 13K, 2K, 330 Ω, 100 Ω, 100 Ω 1206, 2.2K, 200K
 - D2 red LED 0805, J5 JST PH S3B-PH-K
+- J10 reuses the JST PH 2-pin (C173752) and J11 the Phoenix 2-pin (C5188442) of the outputs.
 
 ## Next steps
 
@@ -104,4 +115,4 @@ The schematic has LCSC numbers for the parts reused from the IP5306 board at the
 
 ## Part numbers
 
-U1 LP28400A charger, Q2 its pass P-MOS. U2 HY2120-CB, Q1 FS8205A. U5/U6 HY2213 balancers, Q3/Q4 their MOSFETs. U3 LM2596, U4 AP2112. BT1/BT2 holders, J5 2S pack input. J1 USB-C charge input, J4 USB-C 5 V output, J2/J3 5 V, J8/J9 3.3 V, J7 plug. SW1 on/off.
+U1 LP28400A charger, Q2 its pass P-MOS. U2 HY2120-CB, Q1 FS8205A. U5/U6 HY2213 balancers, Q3/Q4 their MOSFETs. U3 LM2596, U4 AP2112. BT1/BT2 holders, J5 2S pack input. J1 USB-C charge input, J4 USB-C 5 V output, J2/J3 5 V, J8/J9 3.3 V, J7 plug. SW1 on/off, J10 (JST) / J11 (Phoenix) external switch.

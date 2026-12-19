@@ -581,15 +581,15 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/CHG_BOOST"
+        "pattern": "Net-(D1-K)"
       },
       {
         "netclass": "Power",
-        "pattern": "/CHG_RS"
+        "pattern": "Net-(Q2-D)"
       },
       {
         "netclass": "Power",
-        "pattern": "/BUCK_SW"
+        "pattern": "Net-(D3-K)"
       },
       {
         "netclass": "Power",

@@ -576,8 +576,16 @@
         "pattern": "/5V"
       },
       {
+        "netclass": "Supply3V3",
+        "pattern": "/3V3"
+      },
+      {
+        "netclass": "Ground",
+        "pattern": "GND"
+      },
+      {
         "netclass": "Power",
-        "pattern": "/CHG_LX"
+        "pattern": "Net-(U1-CSN)"
       },
       {
         "netclass": "Power",
@@ -585,23 +593,15 @@
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(Q2-D)"
+        "pattern": "Net-(D2-A)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(D3-K)"
+        "pattern": "Net-(D5-K)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(Q1-D-Pad1)"
-      },
-      {
-        "netclass": "Supply3V3",
-        "pattern": "/3V3"
-      },
-      {
-        "netclass": "Ground",
-        "pattern": "GND"
+        "pattern": "Net-(Q3-D)"
       }
     ]
   },

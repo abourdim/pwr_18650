@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "pwr18650")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/symbols/pwr18650.kicad_sym")(options "")(descr "PWR-18650 project parts"))
+)

@@ -1,0 +1,8 @@
+# KiCad local and generated files
+*-backups/
+_autosave-*
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
+production/backups/

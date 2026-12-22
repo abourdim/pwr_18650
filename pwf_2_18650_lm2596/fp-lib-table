@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pwr18650")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/footprints/pwr18650.pretty")(options "")(descr "PWR-18650 project footprints"))
+)
